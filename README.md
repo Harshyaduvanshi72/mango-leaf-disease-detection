@@ -76,7 +76,7 @@ Mango-Leaf-Disease-Detection/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/mango-leaf-disease-detection.git
+git clone https://github.com/Harshyaduvanshi72/mango-leaf-disease-detection.git
 ```
 
 ### 2. Navigate to the Project Folder
