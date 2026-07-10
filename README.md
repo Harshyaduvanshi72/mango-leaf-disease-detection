@@ -181,8 +181,8 @@ This project is licensed under the MIT License.
 B.Tech Computer Science & Engineering  
 MERN Stack Developer | AI & Machine Learning Enthusiast
 
-- GitHub: https://github.com/your-username
-- LinkedIn: https://www.linkedin.com/in/your-linkedin-profile
+- GitHub: https://github.com/Harshyaduvanshi72
+- LinkedIn: https://www.linkedin.com/in/harsh-kumar-6122a9288
 
 ---
 
